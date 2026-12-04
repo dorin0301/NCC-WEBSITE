@@ -326,72 +326,45 @@ if (
 
 
 
+
 // =========================
-// LUXURY CURSOR ANIMATION
+// PREMIUM DOT CURSOR
 // =========================
 
 const cursorDot = document.querySelector(".cursor-dot");
-const cursorRing = document.querySelector(".cursor-ring");
 
 if (
     cursorDot &&
-    cursorRing &&
     window.matchMedia(
         "(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)"
     ).matches
 ) {
-    document.body.classList.add("cursor-ready");
 
-    let mouseX = 0;
-    let mouseY = 0;
-    let ringX = 0;
-    let ringY = 0;
-    let cursorStarted = false;
+    document.body.classList.add("cursor-ready");
 
     document.addEventListener("mousemove", (event) => {
 
-        mouseX = event.clientX;
-        mouseY = event.clientY;
-
-        if (!cursorStarted) {
-            ringX = mouseX;
-            ringY = mouseY;
-            cursorStarted = true;
-        }
-
         cursorDot.style.transform =
-            `translate3d(${mouseX}px, ${mouseY}px, 0) translate(-50%, -50%)`;
+            `translate3d(${event.clientX}px, ${event.clientY}px, 0) translate(-50%, -50%)`;
 
         document.body.classList.toggle(
             "cursor-visible",
-            !event.target.closest("input, textarea")
+            !event.target.closest("input, textarea, select")
         );
 
-        cursorRing.classList.toggle(
+        cursorDot.classList.toggle(
             "hover",
-            Boolean(event.target.closest("a, button, select, .footer h3, .footer p, .footer-column span"))
+            Boolean(event.target.closest("a, button"))
         );
+
     });
 
-    function animateCursor() {
-
-        ringX += (mouseX - ringX) * 0.15;
-        ringY += (mouseY - ringY) * 0.15;
-
-        cursorRing.style.transform =
-            `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%)`;
-
-        requestAnimationFrame(animateCursor);
-    }
-
-    animateCursor();
-
     document.addEventListener("mousedown", () => {
-        cursorRing.classList.add("click");
+        cursorDot.classList.add("click");
     });
 
     window.addEventListener("mouseup", () => {
-        cursorRing.classList.remove("click");
+        cursorDot.classList.remove("click");
     });
 
     document.documentElement.addEventListener("mouseleave", () => {
@@ -400,7 +373,7 @@ if (
 
     window.addEventListener("blur", () => {
         document.body.classList.remove("cursor-visible");
-        cursorRing.classList.remove("click");
+        cursorDot.classList.remove("click");
     });
 }
 

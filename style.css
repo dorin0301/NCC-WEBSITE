@@ -988,7 +988,7 @@ button {
 
 
 /* =========================
-   LUXURY CUSTOM CURSOR
+   PREMIUM DOT CURSOR
 ========================= */
 
 .cursor-dot,
@@ -999,62 +999,48 @@ button {
 @media (hover: hover) and (pointer: fine)
        and (prefers-reduced-motion: no-preference) {
 
-    body.cursor-ready,
-    body.cursor-ready * {
+    body.cursor-ready.cursor-visible,
+    body.cursor-ready.cursor-visible * {
         cursor: none !important;
     }
 
-    .cursor-ready .cursor-dot,
-    .cursor-ready .cursor-ring {
+    .cursor-ready .cursor-dot {
         display: block;
         position: fixed;
         top: 0;
         left: 0;
-        pointer-events: none;
+
+        width: 12px;
+        height: 12px;
+
+        background: #c9a45c;
         border-radius: 50%;
+        box-shadow: 0 0 10px #c9a45c80;
+
+        pointer-events: none;
         z-index: 99999;
         opacity: 0;
-        transition: opacity 0.3s;
+
+        transition:
+            width 0.25s ease,
+            height 0.25s ease,
+            background 0.25s ease,
+            opacity 0.2s ease;
     }
 
-    .cursor-ready.cursor-visible .cursor-dot,
-    .cursor-ready.cursor-visible .cursor-ring {
+    .cursor-ready.cursor-visible .cursor-dot {
         opacity: 1;
     }
 
-    .cursor-dot {
-        width: 7px;
-        height: 7px;
+    .cursor-dot.hover {
+        width: 18px;
+        height: 18px;
         background: #e4c686;
-        box-shadow: 0 0 12px #c9a45c;
     }
 
-    .cursor-ring {
-        width: 36px;
-        height: 36px;
-        border: 1px solid #c9a45c;
-        transition:
-            width 0.3s ease,
-            height 0.3s ease,
-            background 0.3s ease,
-            opacity 0.3s ease;
-    }
-
-    .cursor-ring.hover {
-        width: 60px;
-        height: 60px;
-        background: #c9a45c20;
-    }
-
-    .cursor-ring.click {
-        width: 24px;
-        height: 24px;
-        background: #c9a45c60;
-    }
-
-    body.cursor-ready input,
-    body.cursor-ready textarea {
-        cursor: text !important;
+    .cursor-dot.click {
+        width: 8px;
+        height: 8px;
     }
 }
 
