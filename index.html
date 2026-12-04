@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NCC Milano | Luxury Private Chauffeur</title>
+
+    <meta name="description" content="Servizio NCC premium a Milano, Malpensa, Como e Varese. Transfer aeroportuali e autista privato.">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">NCC<span> LUXURY</span></a>
+
+       <div class="languages">
+    <button type="button" id="langIT" class="active">IT</button>
+    <button type="button" id="langEN">EN</button>
+</div>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <p class="subtitle">PREMIUM CHAUFFEUR SERVICE</p>
+
+                <h1>Il tuo viaggio.<br>Il nostro prestigio.</h1>
+
+                <p class="description">
+                    Autista privato a Milano, Malpensa,
+                    Como e Varese.
+                </p>
+            </div>
+
+            <nav class="floating-nav">
+                <a href="#booking" class="book-btn">Prenota ora</a>
+                <a href="#home">Home</a>
+                <a href="#services">Servizi</a>
+                <a href="#fleet">Flotta</a>
+            </nav>
+
+        </section>
+
+        <section class="destinations">
+            <span>MILANO</span>
+            <span>MALPENSA</span>
+            <span>COMO</span>
+            <span>VARESE</span>
+        </section>
+
+
+<section class="services" id="services">
+
+    <div class="section-heading">
+        <p class="subtitle">EXCLUSIVE MOBILITY</p>
+        <h2>I nostri servizi</h2>
+        <p>Eleganza, comfort e professionalità in ogni viaggio.</p>
+    </div>
+
+    <div class="services-grid">
+
+        <article class="service-card">
+            <span class="service-number">01</span>
+            <h3>Transfer Aeroportuali</h3>
+            <p>
+                Transfer privati da e per Milano Malpensa,
+                Linate e Bergamo.
+            </p>
+            <a href="#booking">Richiedi un preventivo →</a>
+        </article>
+
+        <article class="service-card">
+            <span class="service-number">02</span>
+            <h3>Business Travel</h3>
+            <p>
+                Trasporto executive per aziende,
+                meeting ed eventi professionali.
+            </p>
+            <a href="#booking">Richiedi un preventivo →</a>
+        </article>
+
+        <article class="service-card">
+            <span class="service-number">03</span>
+            <h3>Autista Privato</h3>
+            <p>
+                Un servizio personalizzato per i tuoi
+                spostamenti privati e viaggi esclusivi.
+            </p>
+            <a href="#booking">Richiedi un preventivo →</a>
+        </article>
+
+        <article class="service-card">
+            <span class="service-number">04</span>
+            <h3>Transfer a Lunga Distanza</h3>
+            <p>
+                Viaggi confortevoli tra Milano, Como,
+                Varese e altre destinazioni.
+            </p>
+            <a href="#booking">Richiedi un preventivo →</a>
+        </article>
+
+    </div>
+
+</section>
+
+
+<section class="fleet" id="fleet">
+
+    <div class="section-heading">
+        <p class="subtitle">TRAVEL IN STYLE</p>
+        <h2>La nostra flotta</h2>
+        <p>Veicoli prestigiosi per un'esperienza di viaggio esclusiva.</p>
+    </div>
+
+    <div class="fleet-grid">
+
+        <article class="fleet-card">
+            <div class="fleet-image">
+              <img src="images/mercedes-v.webp" alt="Mercedes V-Class NCC Milano" loading="lazy">
+            </div>
+
+            <div class="fleet-info">
+                <span class="fleet-category">LUXURY VAN</span>
+                <h3>Mercedes-Benz V-Class</h3>
+
+                <p>Spazio, comfort e versatilità per famiglie,
+                   gruppi e viaggi business.</p>
+
+                <a href="#booking" class="fleet-btn">
+                    Richiedi un preventivo →
+                </a>
+            </div>
+        </article>
+
+        <article class="fleet-card">
+            <div class="fleet-image">
+                <img src="images/mercedes-e.webp"
+                     alt="Mercedes E-Class NCC Milano"
+                     loading="lazy">
+            </div>
+
+            <div class="fleet-info">
+                <span class="fleet-category">BUSINESS CLASS</span>
+                <h3>Mercedes-Benz E-Class</h3>
+
+                <p>Eleganza e comfort per trasferimenti
+                   professionali e viaggi privati.</p>
+
+                <a href="#booking" class="fleet-btn">
+                    Richiedi un preventivo →
+                </a>
+            </div>
+        </article>
+
+        <article class="fleet-card">
+            <div class="fleet-image">
+                <img src="images/bmw-7.webp"
+                     alt="BMW Serie 7 NCC Milano"
+                     loading="lazy">
+            </div>
+
+            <div class="fleet-info">
+                <span class="fleet-category">FIRST CLASS</span>
+                <h3>BMW Serie 7</h3>
+
+                <p>Prestigio, raffinatezza e massimo comfort
+                   per i tuoi viaggi esclusivi.</p>
+
+                <a href="#booking" class="fleet-btn">
+                    Richiedi un preventivo →
+                </a>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+
+<section class="booking" id="booking">
+
+    <div class="section-heading">
+        <p class="subtitle">YOUR JOURNEY STARTS HERE</p>
+        <h2>Prenota il tuo transfer</h2>
+        <p>Richiedi un preventivo personalizzato.</p>
+    </div>
+
+    <form id="bookingForm" class="booking-form">
+
+        <div class="form-group">
+            <label for="pickup">Partenza</label>
+            <input type="text" id="pickup"
+                   placeholder="Indirizzo o aeroporto" required>
+        </div>
+
+        <div class="form-group">
+            <label for="destination">Destinazione</label>
+            <input type="text" id="destination"
+                   placeholder="Indirizzo di destinazione" required>
+        </div>
+
+        <div class="form-group">
+            <label for="date">Data</label>
+            <input type="date" id="date" required>
+        </div>
+
+        <div class="form-group">
+            <label for="time">Ora</label>
+            <input type="time" id="time" required>
+        </div>
+
+        <div class="form-group">
+            <label for="passengers">Passeggeri</label>
+            <input type="number" id="passengers"
+                   min="1" value="1" required>
+        </div>
+
+        <div class="form-group">
+            <label for="vehicle">Veicolo</label>
+            <select id="vehicle" required>
+                <option value="">Seleziona veicolo</option>
+                <option>Mercedes V-Class</option>
+                <option>Mercedes E-Class</option>
+                <option>BMW Serie 7</option>
+            </select>
+        </div>
+
+        <div class="form-group full-width">
+            <label for="name">Nome e cognome</label>
+            <input type="text" id="name"
+                   placeholder="Il tuo nome" required>
+        </div>
+
+        <div class="form-group full-width">
+            <label for="notes">Richieste aggiuntive</label>
+            <textarea id="notes" rows="4"
+                      placeholder="Numero del volo, bagagli..."></textarea>
+        </div>
+
+        <button type="submit" class="submit-btn full-width">
+            Richiedi preventivo via WhatsApp
+        </button>
+
+    </form>
+
+</section>
+
+
+    </main>
+
+
+<footer class="footer" id="contact">
+
+    <div class="footer-grid">
+
+        <div class="footer-brand">
+            <a href="#home" class="logo">
+                NCC<span> LUXURY</span>
+            </a>
+
+            <p>
+                Premium chauffeur service.
+                Eleganza e comfort in ogni viaggio.
+            </p>
+        </div>
+
+        <div class="footer-column">
+            <h3>Navigation</h3>
+
+            <a href="#home">Home</a>
+            <a href="#services">Servizi</a>
+            <a href="#fleet">Flotta</a>
+            <a href="#booking">Prenota ora</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Destinations</h3>
+
+            <span>Milano</span>
+            <span>Malpensa Airport</span>
+            <span>Como</span>
+            <span>Varese</span>
+        </div>
+
+        <div class="footer-column">
+            <h3>Contact</h3>
+
+            <span>Milano, Lombardia, Italia</span>
+
+            <a href="#booking">
+                Richiedi un preventivo
+            </a>
+
+            <span>WhatsApp: Coming soon</span>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 NCC LUXURY</p>
+
+        <p>Website Preview — Demo Version</p>
+
+        <a href="#home">Back to top ↑</a>
+    </div>
+
+</footer>
+
+
+<button class="whatsapp-float"
+        id="whatsappButton"
+        aria-label="Contattaci su WhatsApp">
+
+    <svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2a10 10 0 0 0-8.7 15L2 22l5.2-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.4 14.7l-.4-.2-2.4.6.6-2.3-.2-.4A8 8 0 0 1 12 4zm-3.2 3.5c-.3 0-.6.1-.8.4-.3.3-.8.8-.8 1.9s.8 2.2.9 2.3c.1.2 1.6 2.5 3.9 3.5 2.3 1 2.3.7 2.7.7.4 0 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1-.1-.1-.3-.2-.5-.3l-1.7-.8c-.2-.1-.4-.2-.6.1l-.7.8c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.2-.7-.6-1.2-1.4-1.3-1.7-.1-.2 0-.4.1-.5l.4-.5.3-.4c.1-.2 0-.4 0-.5l-.8-1.8c-.1-.3-.3-.4-.5-.4z"/>
+    </svg>
+
+</button>
+
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+</body>
+</html>
