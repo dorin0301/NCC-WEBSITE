@@ -378,3 +378,62 @@ if (
 }
 
 
+
+// =========================
+// LUXURY TEXT SELECTION
+// =========================
+
+function updateSelectionHighlight() {
+
+    document.querySelectorAll(".selection-highlight")
+        .forEach(element => element.remove());
+
+    const selection = window.getSelection();
+
+    if (!selection ||
+        selection.isCollapsed ||
+        !selection.rangeCount) {
+        return;
+    }
+
+    const range = selection.getRangeAt(0);
+
+    const rectangles = range.getClientRects();
+
+    for (const rect of rectangles) {
+
+        if (!rect.width || !rect.height) continue;
+
+        const highlight = document.createElement("div");
+
+        highlight.className = "selection-highlight";
+        highlight.setAttribute("aria-hidden", "true");
+
+        Object.assign(highlight.style, {
+            left: `${rect.left}px`,
+            top: `${rect.top}px`,
+            width: `${rect.width}px`,
+            height: `${rect.height}px`
+        });
+
+        document.body.appendChild(highlight);
+    }
+}
+
+document.addEventListener(
+    "selectionchange",
+    updateSelectionHighlight
+);
+
+window.addEventListener(
+    "scroll",
+    updateSelectionHighlight,
+    { passive: true }
+);
+
+window.addEventListener(
+    "resize",
+    updateSelectionHighlight
+);
+
+

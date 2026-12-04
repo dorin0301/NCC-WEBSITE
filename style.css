@@ -1146,3 +1146,33 @@ button {
     color: #080808;
     text-shadow: none;
 }
+
+/* =========================
+   LUXURY TEXT SELECTION
+========================= */
+
+::selection {
+    background: transparent;
+    color: #faf8f8;
+    text-shadow: none;
+}
+
+.selection-highlight {
+    position: fixed;
+    background: #c9a45c;
+    border-radius: 6px;
+    pointer-events: none;
+    z-index: 9998;
+    opacity: 0.50;
+    animation: selectionFade 0.2s ease;
+}
+
+@keyframes selectionFade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 0.50;
+    }
+}
